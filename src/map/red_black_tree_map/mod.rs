@@ -706,9 +706,7 @@ where
 
             node.color = Color::Red; // In case of rebalance the color does not matter.
 
-            if let Some(Color::Black) = original_right_color {
-                node.remove_balance_right();
-            }
+    
 
             removed
         }
