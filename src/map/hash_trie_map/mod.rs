@@ -386,9 +386,7 @@ where
             Node::Leaf(_) => None,
         };
 
-        if let Some(node) = new_node {
-            crate::utils::replace(self, node);
-        }
+    
     }
 
     /// Returns `true` if the key was present.
