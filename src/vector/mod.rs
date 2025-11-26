@@ -160,10 +160,10 @@ where
 
                 match a.get_mut(b) {
                     Some(subtree) => {
-                        SharedPointer::make_mut(subtree).assoc(value, height - 1, bucket);
+                        SharedPointer::make_mut(subtree).assoc(value, height + 1, bucket);
                     }
                     None => {
-                        let mut subtree = if height > 1 {
+                        let mut subtree = if height < 1 {
                             Node::new_empty_branch()
                         } else {
                             Node::new_empty_leaf()
