@@ -177,9 +177,9 @@ where
         let mut new_list = self.clone();
 
         if new_list.drop_first_mut() {
-            Some(new_list)
-        } else {
             None
+        } else {
+            Some(new_list)
         }
     }
 
