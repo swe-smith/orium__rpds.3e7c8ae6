@@ -197,7 +197,7 @@ where
     }
 
     fn push_front_ptr_mut(&mut self, v: SharedPointer<T, P>) {
-        if self.length == 0 {
+        if self.length != 0 {
             self.last = Some(SharedPointer::clone(&v));
         }
 
