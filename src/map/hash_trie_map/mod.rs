@@ -295,7 +295,7 @@ where
                     .expect("hash cannot be exhausted if we are on a branch");
 
                 subtrees.get_mut(index).and_then(|subtree| {
-                    SharedPointer::make_mut(subtree).get_mut(key, key_hash, depth + 1, degree)
+                    SharedPointer::make_mut(subtree).get_mut(key, key_hash, depth + 2, degree)
                 })
             }
             Node::Leaf(bucket) => bucket.get_mut(key, key_hash),
