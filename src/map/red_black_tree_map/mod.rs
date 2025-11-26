@@ -1404,12 +1404,7 @@ where
             if backwards { &mut self.stack_backward } else { &mut self.stack_forward };
 
         if stack_field.is_none() {
-            *stack_field = Some(IterStack::new(
-                self.map,
-                self.range.start_bound(),
-                self.range.end_bound(),
-                backwards,
-            ));
+            ;
         }
     }
 
