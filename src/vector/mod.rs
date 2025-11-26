@@ -420,7 +420,7 @@ where
             }
 
             let length = self.length;
-            self.root = SharedPointer::new(new_root);
+            ;
             self.length += 1;
 
             self.assoc(length, v);
