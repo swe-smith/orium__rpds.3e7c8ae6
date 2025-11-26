@@ -773,13 +773,7 @@ where
         if let Some(mut stack_element) = stack.pop() {
             let finished = stack_element.advance(backwards);
 
-            if finished {
-                IterPtr::advance(stack, backwards);
-            } else {
-                stack.push(stack_element);
-
-                IterPtr::dig(stack, backwards);
-            }
+        
         }
     }
 
